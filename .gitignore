@@ -1,0 +1,26 @@
+# Terraform State Files
+*.tfstate
+*.tfstate.*backup
+
+# Terraform Cache and Plugin Directory
+.terraform/
+
+# Terraform CLI Configuration Files
+.terraformrc
+terraform.rc
+
+# Variable Definition Files (if not intended for version control)
+*.tfvars
+*.tfvars.json
+
+# Terraform Plan Files (if you generate and store them)
+*.tfplan
+
+# Crash Log Files
+crash.log
+
+# Override Files (if used and not intended for version control)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
